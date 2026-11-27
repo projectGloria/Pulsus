@@ -1,0 +1,7 @@
+bin/
+obj/
+stage/
+dist/
+.vs/
+*.user
+TestResults/

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Pulsus.App/Pulsus.App.csproj" />
+    <Project Path="src/Pulsus.Core/Pulsus.Core.csproj" />
+    <Project Path="src/Pulsus.Sensors/Pulsus.Sensors.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Pulsus.Tests/Pulsus.Tests.csproj" />
+  </Folder>
+</Solution>

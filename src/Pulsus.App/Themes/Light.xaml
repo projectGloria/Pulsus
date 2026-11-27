@@ -1,0 +1,16 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="WindowBackground" Color="#FFF3F3F5" />
+    <SolidColorBrush x:Key="SurfaceBackground" Color="#B3FFFFFF" />
+    <SolidColorBrush x:Key="TextPrimary" Color="#FF1A1A1E" />
+    <SolidColorBrush x:Key="TextSecondary" Color="#FF5E5E68" />
+    <SolidColorBrush x:Key="Accent" Color="#FF0067C0" />
+    <!-- Darker than the dark theme's amber and red so they keep contrast on a light backdrop. -->
+    <SolidColorBrush x:Key="LevelWarning" Color="#FFB86E00" />
+    <SolidColorBrush x:Key="LevelCritical" Color="#FFC42B1C" />
+    <SolidColorBrush x:Key="ChipBackground" Color="#260067C0" />
+    <SolidColorBrush x:Key="ControlHover" Color="#14000000" />
+    <SolidColorBrush x:Key="ControlPressed" Color="#0A000000" />
+    <SolidColorBrush x:Key="FocusBorder" Color="#FF1A1A1E" />
+    <SolidColorBrush x:Key="BadgeForeground" Color="#FF1B1B1F" />
+</ResourceDictionary>
